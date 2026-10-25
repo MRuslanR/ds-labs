@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.o
+**/program
+task3_rwlock/library
+task1_mandelbrot/mandelbrot.csv
+task2_nbody/trajectories.csv
